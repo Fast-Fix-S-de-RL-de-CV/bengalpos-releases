@@ -1,17 +1,17 @@
-version: 1.0.13
+version: 1.0.17
 files:
-  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-x64.zip
-    sha512: +5gphL1kiGuRiLv1lATpXP8zr0cFLZbB1c9zt+yiETr9genyNA2uIXhoY+570OzjEuPo56/UsorfjCl/YtWnRQ==
-    size: 317603711
-  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-arm64.zip
-    sha512: H0e9b02LvNQmmsKQVmcd4GyhGcL7p4TPEjdWHmq6YYtbb9XPpyTWF21BrWg36W4IvJXWsZxmi6eqtmxFMzUCEQ==
-    size: 309490868
-  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-x64.dmg
-    sha512: DnM5CqzCN0bysv+Ap36lq3PYaPNTj/MAAAXRziMvLpXhYWTe5Vd9bfJj8SBCEbtcDSTd1W5VCkkS0FTErS1smg==
-    size: 328686582
-  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-arm64.dmg
-    sha512: mcv0Zg2fbuFrsQBbwyiFfRvgi2Hf8YtaNAHuDMQiMhhkqMD4rPuZVLT5MSL129yew11opUlNH8jgyrcoEN8FPg==
-    size: 320557209
-path: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-x64.zip
-sha512: +5gphL1kiGuRiLv1lATpXP8zr0cFLZbB1c9zt+yiETr9genyNA2uIXhoY+570OzjEuPo56/UsorfjCl/YtWnRQ==
-releaseDate: '2026-11-25T07:58:35.125Z'
+  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-x64.zip
+    sha512: 7XbyhYiRGjOuNku+pycg6q/jYrheKOy83BNsBtdm5bQh/0f2gvgA/Sy/W1ROZ/DqsEPcA05/9b0RvckWk1Kv+g==
+    size: 318439956
+  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-arm64.zip
+    sha512: o5ccfwgfZ97ghAhVyxT0j2mOOx1Kt85M4InpBdVyW5LxH7/5eighZnjjdkHnbLfHFpjTucJtKyCpg9QmHaGRKg==
+    size: 310327065
+  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-x64.dmg
+    sha512: lXrlcVb+fXfjqC4K7uLOOslvW1K4NDuhNtTG7u8GXWHnbHFw5ej5Ef0V2UEU8mEyq6qTq7iHrlSDyW92qAktYQ==
+    size: 329641152
+  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-arm64.dmg
+    sha512: Hn1QUc2eW2nb7VGzZ7H4FGr+KhzKxKn93kaGb7z7pGk+EotIvlr7xdQq2TbHoHGnspCRzvCpEESCoobTIPb8Kw==
+    size: 321485076
+path: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-x64.zip
+sha512: 7XbyhYiRGjOuNku+pycg6q/jYrheKOy83BNsBtdm5bQh/0f2gvgA/Sy/W1ROZ/DqsEPcA05/9b0RvckWk1Kv+g==
+releaseDate: '2026-12-02T08:13:00.138Z'

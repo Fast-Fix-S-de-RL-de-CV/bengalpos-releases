@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-26T07:56:04Z",
-  "notes": "Windows 1.0.15: Compra rápida y Compra de mercancía desde Gasto para negocios y grupos autorizados.",
+  "updatedAt": "2026-12-02T08:16:03Z",
+  "notes": "Bengal POS 1.032 (Mac 1.0.17): nuevas tarjetas de producto en el POS, aviso de demo en perfil, mejoras de báscula USB y estabilidad Bluetooth.",
   "android": {
     "version": "1.022",
     "build": 23,
@@ -17,9 +17,9 @@
     "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.029/BengalPOS-Setup-1.0.15.exe"
   },
   "mac": {
-    "version": "1.0.13",
-    "arm64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-arm64.dmg",
-    "x64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.027/BengalPOS-1.0.13-mac-x64.dmg"
+    "version": "1.0.17",
+    "arm64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-arm64.dmg",
+    "x64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-x64.dmg"
   },
   "comandero": {
     "android": {
