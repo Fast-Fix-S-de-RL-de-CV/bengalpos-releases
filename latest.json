@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T08:16:03Z",
-  "notes": "Bengal POS 1.032 (Mac 1.0.17): nuevas tarjetas de producto en el POS, aviso de demo en perfil, mejoras de báscula USB y estabilidad Bluetooth.",
+  "updatedAt": "2026-12-04T00:36:08Z",
+  "notes": "Bengal POS 1.033: la cámara del escáner se ve derecha en terminales con la cámara montada de lado, nuevas tarjetas de producto en el POS, mejoras de báscula USB y estabilidad Bluetooth.",
   "android": {
-    "version": "1.022",
-    "build": 23,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.022/BengalPOS-1.022-android.apk",
+    "version": "1.033",
+    "build": 33,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-1.033-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
