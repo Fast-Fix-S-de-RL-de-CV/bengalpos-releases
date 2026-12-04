@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T00:36:08Z",
-  "notes": "Bengal POS 1.033: la cámara del escáner se ve derecha en terminales con la cámara montada de lado, nuevas tarjetas de producto en el POS, mejoras de báscula USB y estabilidad Bluetooth.",
+  "updatedAt": "2026-12-04T03:21:40Z",
+  "notes": "Bengal POS 1.033 (escritorio 1.0.18): nuevas tarjetas de producto en el POS, asistente de impresoras USB con respaldo para Windows y, en Android, la cámara del escáner derecha en terminales con la cámara de lado, mejoras de báscula USB y estabilidad Bluetooth.",
   "android": {
     "version": "1.033",
     "build": 33,
@@ -13,13 +13,13 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.15",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.029/BengalPOS-Setup-1.0.15.exe"
+    "version": "1.0.18",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-Setup-1.0.18.exe"
   },
   "mac": {
-    "version": "1.0.17",
-    "arm64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-arm64.dmg",
-    "x64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.032/BengalPOS-1.0.17-mac-x64.dmg"
+    "version": "1.0.18",
+    "arm64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-1.0.18-mac-arm64.dmg",
+    "x64": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-1.0.18-mac-x64.dmg"
   },
   "comandero": {
     "android": {
