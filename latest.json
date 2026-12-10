@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T03:21:40Z",
-  "notes": "Bengal POS 1.033 (escritorio 1.0.18): nuevas tarjetas de producto en el POS, asistente de impresoras USB con respaldo para Windows y, en Android, la cámara del escáner derecha en terminales con la cámara de lado, mejoras de báscula USB y estabilidad Bluetooth.",
+  "updatedAt": "2026-12-10T23:24:25Z",
+  "notes": "Windows 1.0.19. La caja registra el peso confirmado por la báscula y conserva cada pesada en su propio renglón.",
   "android": {
     "version": "1.033",
     "build": 33,
@@ -13,8 +13,8 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.18",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-Setup-1.0.18.exe"
+    "version": "1.0.19",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.19/BengalPOS-Setup-1.0.19.exe"
   },
   "mac": {
     "version": "1.0.18",
