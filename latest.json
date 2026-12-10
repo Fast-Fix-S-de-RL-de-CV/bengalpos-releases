@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-10T23:24:25Z",
-  "notes": "Windows 1.0.19. La caja registra el peso confirmado por la báscula y conserva cada pesada en su propio renglón.",
+  "updatedAt": "2026-12-10T23:39:14Z",
+  "notes": "Android 1.034. La caja conserva el peso confirmado de cada pesada. El botón de actualización por APK solicita la descarga a Android y muestra su estado.",
   "android": {
-    "version": "1.033",
-    "build": 33,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.033/BengalPOS-1.033-android.apk",
+    "version": "1.034",
+    "build": 34,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.034/BengalPOS-1.034-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
