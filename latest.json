@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T00:15:43Z",
-  "notes": "Windows 1.0.20. Los pesos de la báscula se muestran con tres decimales al pesar y en el resumen del pedido. Por ejemplo, 150 gramos aparecen como 0.150 kg.",
+  "updatedAt": "2026-12-11T06:37:22Z",
+  "notes": "Android 1.035: boletos de estacionamiento con código de barras y tipografía de la caja.",
   "android": {
-    "version": "1.034",
-    "build": 34,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.034/BengalPOS-1.034-android.apk",
+    "version": "1.035",
+    "build": 35,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.035/BengalPOS-1.035-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
