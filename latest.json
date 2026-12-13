@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11T06:37:22Z",
-  "notes": "Android 1.035: boletos de estacionamiento con código de barras y tipografía de la caja.",
+  "updatedAt": "2026-12-13T22:54:03Z",
+  "notes": "Android 1.036: lectura de boletos, cortesías, búsqueda por placas e historial de estacionamiento.",
   "android": {
-    "version": "1.035",
-    "build": 35,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.035/BengalPOS-1.035-android.apk",
+    "version": "1.036",
+    "build": 36,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.036/BengalPOS-1.036-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
