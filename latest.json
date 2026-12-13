@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T22:54:03Z",
-  "notes": "Android 1.036: lectura de boletos, cortesías, búsqueda por placas e historial de estacionamiento.",
+  "updatedAt": "2026-12-13T23:25:35Z",
+  "notes": "Android 1.037: cortesía completa con sello para boletos emitidos con una tarifa anterior.",
   "android": {
-    "version": "1.036",
-    "build": 36,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.036/BengalPOS-1.036-android.apk",
+    "version": "1.037",
+    "build": 37,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.037/BengalPOS-1.037-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
