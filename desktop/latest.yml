@@ -1,8 +1,8 @@
-version: 1.0.28
+version: 1.0.29
 files:
-  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.28/BengalPOS-Setup-1.0.28.exe
-    sha512: q2mZEU6CsDnc0bkaq50RAywRacs97V6qqEbeYpVoGK9xgX1mYP0UD+6KVCDVhFBLB3CXSgsLdqLgX/BKUMy88Q==
-    size: 257966253
-path: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.28/BengalPOS-Setup-1.0.28.exe
-sha512: q2mZEU6CsDnc0bkaq50RAywRacs97V6qqEbeYpVoGK9xgX1mYP0UD+6KVCDVhFBLB3CXSgsLdqLgX/BKUMy88Q==
-releaseDate: '2026-12-14T03:53:39.705Z'
+  - url: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.29/BengalPOS-Setup-1.0.29.exe
+    sha512: fbKkSmfTUEg/66svTOSiODnn8jlMcovBZ2UMYW77FNX5hxRWSJanlYGscyj/1FTU/q616ZYUfqsyr/HWBbAkLQ==
+    size: 257988044
+path: https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.29/BengalPOS-Setup-1.0.29.exe
+sha512: fbKkSmfTUEg/66svTOSiODnn8jlMcovBZ2UMYW77FNX5hxRWSJanlYGscyj/1FTU/q616ZYUfqsyr/HWBbAkLQ==
+releaseDate: '2026-12-14T04:16:45.234Z'

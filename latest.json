@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T04:18:24Z",
-  "notes": "Bengal POS 1.042. Boletos en Suspendidas, reposición opcional al salir y consulta del folio de venta.",
+  "updatedAt": "2026-12-14T04:23:19Z",
+  "notes": "Bengal POS 1.0.29 x64. Boletos pendientes en Suspendidas, copias con reposición opcional al salir y consulta de venta por código de barras. Sin firma Authenticode.",
   "android": {
     "version": "1.042",
     "build": 42,
@@ -13,8 +13,8 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.28",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.28/BengalPOS-Setup-1.0.28.exe"
+    "version": "1.0.29",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.29/BengalPOS-Setup-1.0.29.exe"
   },
   "mac": {
     "version": "1.0.18",
