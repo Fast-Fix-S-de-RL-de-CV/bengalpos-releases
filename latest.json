@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T02:24:52Z",
-  "notes": "Android 1.040. Progreso de descarga y apertura del instalador para APK directo. Impresión de original y copia con emisor de sucursal y logos.",
+  "updatedAt": "2026-12-14T02:27:43Z",
+  "notes": "Windows 1.0.27 para cajas x64. Impresión de original y copia en recetas y hojas de servicio desde caja, con emisor de la sucursal, logotipos y códigos de barras. Instalador sin firma Authenticode.",
   "android": {
     "version": "1.040",
     "build": 40,
@@ -13,8 +13,8 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.26",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.26/BengalPOS-Setup-1.0.26.exe"
+    "version": "1.0.27",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.27/BengalPOS-Setup-1.0.27.exe"
   },
   "mac": {
     "version": "1.0.18",
