@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T03:50:25Z",
-  "notes": "Android 1.041. Cobro de mesas en la moneda del negocio, productos adicionales y apertura del cajón al confirmar el efectivo.",
+  "updatedAt": "2026-12-14T03:59:40Z",
+  "notes": "Windows 1.0.28 para cajas x64. Cobro de mesas con moneda configurada, consumos de solo lectura, productos adicionales y cajón al cobrar en efectivo. Instalador sin firma Authenticode.",
   "android": {
     "version": "1.041",
     "build": 41,
@@ -13,8 +13,8 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.27",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.27/BengalPOS-Setup-1.0.27.exe"
+    "version": "1.0.28",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.28/BengalPOS-Setup-1.0.28.exe"
   },
   "mac": {
     "version": "1.0.18",
