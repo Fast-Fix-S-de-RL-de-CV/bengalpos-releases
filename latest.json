@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T01:42:58Z",
-  "notes": "Windows 1.0.25 para cajas x64. Bloqueo de boletos reutilizados y resumen de pago. Impresión y escaneo de recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas. Instalador sin firma Authenticode.",
+  "updatedAt": "2026-12-14T01:44:08Z",
+  "notes": "Android 1.038: bloqueo de boletos reutilizados, resumen de pago, códigos de barras en recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas.",
   "android": {
-    "version": "1.037",
-    "build": 37,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.037/BengalPOS-1.037-android.apk",
+    "version": "1.038",
+    "build": 38,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.038/BengalPOS-1.038-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
