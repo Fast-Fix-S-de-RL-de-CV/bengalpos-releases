@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T02:27:43Z",
-  "notes": "Windows 1.0.27 para cajas x64. Impresión de original y copia en recetas y hojas de servicio desde caja, con emisor de la sucursal, logotipos y códigos de barras. Instalador sin firma Authenticode.",
+  "updatedAt": "2026-12-14T03:50:25Z",
+  "notes": "Android 1.041. Cobro de mesas en la moneda del negocio, productos adicionales y apertura del cajón al confirmar el efectivo.",
   "android": {
-    "version": "1.040",
-    "build": 40,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.040/BengalPOS-1.040-android.apk",
+    "version": "1.041",
+    "build": 41,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.041/BengalPOS-1.041-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
