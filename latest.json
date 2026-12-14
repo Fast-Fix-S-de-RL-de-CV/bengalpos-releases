@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T02:01:20Z",
-  "notes": "Windows 1.0.26 para cajas x64. Lectura de folios pegados y captura manual con Enter. Bloqueo de boletos reutilizados y resumen de pago. Impresión y escaneo de recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas. Instalador sin firma Authenticode.",
+  "updatedAt": "2026-12-14T02:03:33Z",
+  "notes": "Android 1.039: captura manual con Enter, bloqueo de boletos reutilizados, resumen de pago, códigos de barras en recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas.",
   "android": {
-    "version": "1.038",
-    "build": 38,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.038/BengalPOS-1.038-android.apk",
+    "version": "1.039",
+    "build": 39,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.039/BengalPOS-1.039-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
