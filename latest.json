@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T23:55:25Z",
-  "notes": "Windows 1.0.24 para cajas x64. Boletos de estacionamiento, cortesías y reintentos de actualización. Instalador sin firma Authenticode.",
+  "updatedAt": "2026-12-14T01:42:58Z",
+  "notes": "Windows 1.0.25 para cajas x64. Bloqueo de boletos reutilizados y resumen de pago. Impresión y escaneo de recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas. Instalador sin firma Authenticode.",
   "android": {
     "version": "1.037",
     "build": 37,
@@ -13,8 +13,8 @@
     "lookup": "https://itunes.apple.com/lookup?bundleId=com.bengalpos.app&country=mx"
   },
   "windows": {
-    "version": "1.0.24",
-    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.24/BengalPOS-Setup-1.0.24.exe"
+    "version": "1.0.25",
+    "url": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.0.25/BengalPOS-Setup-1.0.25.exe"
   },
   "mac": {
     "version": "1.0.18",
