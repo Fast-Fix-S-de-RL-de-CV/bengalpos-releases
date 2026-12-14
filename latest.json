@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T02:03:33Z",
-  "notes": "Android 1.039: captura manual con Enter, bloqueo de boletos reutilizados, resumen de pago, códigos de barras en recetas, hojas de taller, cotizaciones y tickets en ventas suspendidas.",
+  "updatedAt": "2026-12-14T02:24:52Z",
+  "notes": "Android 1.040. Progreso de descarga y apertura del instalador para APK directo. Impresión de original y copia con emisor de sucursal y logos.",
   "android": {
-    "version": "1.039",
-    "build": 39,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.039/BengalPOS-1.039-android.apk",
+    "version": "1.040",
+    "build": 40,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.040/BengalPOS-1.040-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
