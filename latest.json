@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T04:23:19Z",
-  "notes": "Bengal POS 1.0.29 x64. Boletos pendientes en Suspendidas, copias con reposición opcional al salir y consulta de venta por código de barras. Sin firma Authenticode.",
+  "updatedAt": "2026-12-14T06:49:12Z",
+  "notes": "Android 1.044 · Recupera mesas desde el mapa y Mesas activas. Carga los pedidos para llevar en Ventas suspendidas y envía a cocina los productos nuevos.",
   "android": {
-    "version": "1.042",
-    "build": 42,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.042/BengalPOS-1.042-android.apk",
+    "version": "1.044",
+    "build": 44,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.044/BengalPOS-1.044-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
