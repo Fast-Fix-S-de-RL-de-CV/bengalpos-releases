@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T03:59:40Z",
-  "notes": "Windows 1.0.28 para cajas x64. Cobro de mesas con moneda configurada, consumos de solo lectura, productos adicionales y cajón al cobrar en efectivo. Instalador sin firma Authenticode.",
+  "updatedAt": "2026-12-14T04:18:24Z",
+  "notes": "Bengal POS 1.042. Boletos en Suspendidas, reposición opcional al salir y consulta del folio de venta.",
   "android": {
-    "version": "1.041",
-    "build": 41,
-    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.041/BengalPOS-1.041-android.apk",
+    "version": "1.042",
+    "build": 42,
+    "apk": "https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/download/v1.042/BengalPOS-1.042-android.apk",
     "play": "https://play.google.com/store/apps/details?id=com.bengalpos.app"
   },
   "ios": {
