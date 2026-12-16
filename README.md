@@ -15,7 +15,7 @@ Instaladores oficiales de **Bengal POS**, el punto de venta de [bengalpos.com](h
 Las apps revisan solas si hay una versión nueva y avisan con una burbuja para actualizar.
 
 - **Mac:** firmada con Developer ID y notarizada por Apple.
-- **Windows:** si SmartScreen pregunta, «Más información» → «Ejecutar de todas formas».
+- **Windows:** La versión 1.0.30 para x64 se distribuye sin firma Authenticode. Windows puede mostrar una advertencia de SmartScreen. Verifica la procedencia del instalador y compara su SHA-256 con el valor publicado en la [versión de Windows](https://github.com/Fast-Fix-S-de-RL-de-CV/bengalpos-releases/releases/tag/v1.0.30) antes de instalar.
 - **Android:** al abrir el APK, Android pide permitir la instalación desde el navegador.
 
 ## Para el equipo
